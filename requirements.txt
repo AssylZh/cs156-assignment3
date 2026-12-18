@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+pillow-heif
+opencv-python
+torch
+torchvision
+transformers
+xgboost
+tensorflow
+tensorflow_hub
+# facenet-pytorch is installed separately with --no-deps (see README),
+# so it does not replace the PyTorch version already in Colab.

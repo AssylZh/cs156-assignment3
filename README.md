@@ -58,6 +58,3 @@ Faces are found and aligned with MTCNN. I compare eigenfaces and Fisherfaces on 
 
 The shoots are guessed from colour clustering, so the grouped split may be harder for colour-based models than with real shoots. The data is small (472 faces of 7 people) and made of retouched promotional photos. The outsider test uses other members, not strangers. See the paper for the full list.
 
-## Author
-
-Assyl Zhanuzak, Minerva, CS156, Fall 2026.

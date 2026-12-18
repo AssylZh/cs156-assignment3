@@ -21,11 +21,10 @@ Full tables, equations and discussion are in the paper (PDF in this repo).
 
 | File | What it is |
 |---|---|
-| `who_is_it.ipynb` | The main notebook: data audit and shoot groups, face detection and alignment, baselines, face embeddings, ArcFace and triplet fine-tuning, other models (SVM, XGBoost, small neural network, Fisherfaces, ResNet-18 transfer learning, CLIP), learning curve, calibration, outsider rejection, style transfer |
-| `guess_shoots.py` | Preparation step. Groups each member's photos within each album into guessed shoots (colour clustering) and renames them `era__sN__001.jpg` |
+| `colab_notebook_assignment3.ipynb` | The main notebook: data audit and shoot groups, face detection and alignment, baselines, face embeddings, ArcFace and triplet fine-tuning, other models (SVM, XGBoost, small neural network, Fisherfaces, ResNet-18 transfer learning, CLIP), learning curve, calibration, outsider rejection, style transfer |
+| `guessing_shoots_from_pictures.py` | Preparation step. Groups each member's photos within each album into guessed shoots (colour clustering) and renames them `era__sN__001.jpg` |
 | `results/` | Result tables (CSV) written by the notebook |
 | `requirements.txt` | Python packages |
-| `paper.pdf` | The write-up |
 
 ## Data (not included)
 
@@ -43,9 +42,9 @@ For example `dimension__s1__001.jpg`. The part before the first `__` is the era,
 
 ## How to run (Google Colab)
 
-1. Put the photos in the layout above. If you do not have real shoot names, run `guess_shoots.py` first (it needs no GPU). It writes the renamed photos to `cs156-a3-faces-named/` and picture sheets to `cs156-a3-check-sheets/` so you can check the guesses by eye.
+1. Put the photos in the layout above. If you do not have real shoot names, run `guessing_shoots_from_pictures.py` first (it needs no GPU). It writes the renamed photos to `cs156-a3-faces-named/` and picture sheets to `cs156-a3-check-sheets/` so you can check the guesses by eye.
 2. Zip the folder as `cs156-a3-faces.zip` and upload it to the top of Google Drive.
-3. Open `who_is_it.ipynb` in Colab, choose Runtime, Change runtime type, GPU (T4), and run the cells from top to bottom.
+3. Open `colab_notebook_assignment3.ipynb` in Colab, choose Runtime, Change runtime type, GPU (T4), and run the cells from top to bottom.
 4. Results and figures are saved to `MyDrive/cs156_a3/`.
 
 The notebook installs `facenet-pytorch` with `pip install --no-deps` so it does not replace Colab's PyTorch. Other packages are in `requirements.txt`.

@@ -1,4 +1,4 @@
-# Who Is It? Telling Group Members Apart from Photos
+# Identifying ENHYPEN Members in Images: Evaluating Model Generalization Across Unseen Photoshoots and Comebacks
 
 CS156 Assignment 3. Can a model tell which member of Enhypen is in a photo, and does the score still hold on photo shoots and comebacks it has never seen?
 
